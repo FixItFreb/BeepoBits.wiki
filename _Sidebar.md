@@ -1,1 +1,1 @@
-[Home](https://github.com/FixItFreb/BeepoBits/wiki)
+- **[Home](https://github.com/FixItFreb/BeepoBits/wiki)**
