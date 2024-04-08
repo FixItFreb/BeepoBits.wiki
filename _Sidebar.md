@@ -2,3 +2,5 @@
 - **BeepoCore**
   - **[Event Domains](https://github.com/FixItFreb/BeepoBits/wiki/Event-Domains)**
     - **[Stream Events](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events)**
+- **BeepoTwitch**
+  - **[Stream Event Decorators](https://github.com/FixItFreb/BeepoBits/wiki/BeepoTwitch-Decorators)**
