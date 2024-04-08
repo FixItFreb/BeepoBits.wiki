@@ -1,4 +1,4 @@
 - **[Home](https://github.com/FixItFreb/BeepoBits/wiki)**
 - **BeepoCore**
-  - **Event Domains**
-    - **[StreamEvents](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events)**
+  - **[Event Domains](https://github.com/FixItFreb/BeepoBits/wiki/Event-Domains)**
+    - **[Stream Events](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events)**
