@@ -27,26 +27,50 @@ Currently available events types are:
 
 # Reference
 ## Donation
-The type name of this field is
 | Field | Type | Description |
 |--|--|--|
 | `user_name` | `string` | The name of the user that has donated to your channel |
 | `total` | `int` | The total amount that was donated* |
-| `decorators` | `Array<Dictionary>` | Check [decorators]() for more info |
+| `message` | `string` | A message which the donator provided |
+| `is_anonymous` | `bool` | Whether the donation was anonymous. This can mean that the `user_name` field will be empty or null |
+| `decorators` | `Array<Dictionary>` | Check [decorators](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events/_edit#decorators) for more info |
+
 *Generally in cents, but website integrations could use this to describe other types of donations with more info provided through decorators.
 
 ## Follow
-The type name of this field is
-| Field | Description |
-|--|--|
-| `user_name` | The name of the user that has just followed your channel |
-| `decorators` | Check [decorators]() for more info |
+| Field | Type | Description |
+|--|--|--|
+| `user_name` | `string` | The name of the user that has just followed your channel |
+| `decorators` | `Array<Dictionary>` | Check [decorators](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events/_edit#decorators) for more info |
 
-## `subscription`
-| Field | Description |
-|--|--|
-| `user_name` | The name of the user that has just followed your channel |
-| `decorators` | Check [decorators]() for more info |
+## Message
+| Field | Type | Description |
+|--|--|--|
+| `user_name` | `string` | The name of the user that has sent a message in your chat |
+| `message` | `string` | The message contents that the user sent |
+| `decorators` | `Array<Dictionary>` | Check [decorators](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events/_edit#decorators) for more info |
+
+## Raid
+| Field | Type | Description |
+|--|--|--|
+| `user_name` | `string` | The name of the broadcaster that has raided your channel |
+| `viewers` | `int` | The amount of viewers that the raid has brought |
+| `decorators` | `Array<Dictionary>` | Check [decorators](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events/_edit#decorators) for more info |
+
+## Redeem
+| Field | Type | Description |
+|--|--|--|
+| `user_name` | `string` | The name of the broadcaster that has redeem a reward in your channel |
+| `title` | `string` | The title of the reward that has been redeemed |
+| `user_input` | `string` | Any input that the user has provided as part of the redeem |
+| `decorators` | `Array<Dictionary>` | Check [decorators](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events/_edit#decorators) for more info |
+
+## Subscription
+| Field | Type | Description |
+|--|--|--|
+| `user_name` | `string` | The name of the user that has just subscribed to your channel |
+| `is_gift` | `bool` | Whether the subscription was a gift from another viewer |
+| `decorators` | `Array<Dictionary>` | Check [decorators](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events/_edit#decorators) for more info |
 
 # Decorators
 These are general fields that every integration should be able to provide, but often times most of the details are lost. Decorators are a system for integration plugins to provide extra information that could be used to prettify the resulting event (for example providing emotes with a message.) However since every integration can define their own custom decorators, supporting all of them can be laborious. Consult the wiki pages for integrations relevant for you to see what kind of decorators they provide.
