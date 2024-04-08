@@ -87,3 +87,4 @@ Currently available events types are:
 # Decorators
 These are general fields that every integration should be able to provide, but often times most of the details are lost. Decorators are a system for integration plugins to provide extra information that could be used to prettify the resulting event (for example providing emotes with a message.) However since every integration can define their own custom decorators, supporting all of them can be laborious. Consult the wiki pages for integrations relevant for you to see what kind of decorators they provide.
 
+All decorators should contain a `type` field of type `string` which represents a namespaced identifier for that specific decorator, for example `MyAddonNamespace_MyType`.
