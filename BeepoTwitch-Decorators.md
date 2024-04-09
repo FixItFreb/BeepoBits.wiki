@@ -1,7 +1,9 @@
 # Decorator types
 ## Text
 Type: `twitch_text`
+
 Description: Extra text information provided with the event.
+
 Fields:
 | Field | Type | Description |
 |--|--|--|
@@ -9,7 +11,9 @@ Fields:
 
 ## Donation Type
 Type: `twitch_donation_type`
+
 Description: The type of the donation that has been received.
+
 Fields:
 | Field | Type | Description |
 |--|--|--|
@@ -19,7 +23,9 @@ Fields:
 
 ## Emote
 Type: `twitch_emote`
+
 Description: An emote embedded in the text.
+
 Fields:
 | Field | Type | Description |
 |--|--|--|
@@ -29,7 +35,9 @@ Fields:
 
 ## Cheer
 Type: `twitch_cheer`
+
 Description: Cheer information embedded in a message.
+
 Fields:
 | Field | Type | Description |
 |--|--|--|
@@ -39,7 +47,9 @@ Fields:
 
 ## Badge
 Type: `twitch_badge`
+
 Description: Badge information embedded in a message.
+
 Fields:
 | Field | Type | Description |
 |--|--|--|
