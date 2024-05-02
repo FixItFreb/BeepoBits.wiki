@@ -42,7 +42,7 @@ Currently available events types are:
 |--|--|--|
 | `user_name` | `string` | The name of the user that has donated to your channel |
 | `total` | `int` | The total amount that was donated |
-| `type` | `string` | What exactly was donated (cents, bits, subscriptions, etc) Filled by individual implementations.|
+| `type` | `string` | What exactly was donated (cents, bits, subscriptions, etc.) Filled by individual implementations.|
 | `message` | `string` | A message which the donator provided |
 | `is_anonymous` | `bool` | Whether the donation was anonymous. This can mean that the `user_name` field will be empty or null |
 
