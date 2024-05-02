@@ -2,9 +2,11 @@ This page contains common problems and solutions when working with BeepoBits.
 
 ## Unable to load addon
 When trying to activate the plugins on a fresh project, you might get an error message like this:
+
 ![image](https://github.com/FixItFreb/BeepoBits/assets/155377893/5851fa04-fe0a-4392-bdf6-dc3508d0dbc5)
 
 This can be resolved by simply building the project once after including the addons. You can do so by pressing the hammer icon in the launch tray.
+
 ![image](https://github.com/FixItFreb/BeepoBits/assets/155377893/690ddacb-b506-48e2-9611-10c95ce346d6)
 
 
