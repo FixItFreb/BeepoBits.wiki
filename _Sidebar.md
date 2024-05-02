@@ -4,3 +4,4 @@
     - **[Stream Events](https://github.com/FixItFreb/BeepoBits/wiki/Stream-Events)**
 - **BeepoTwitch**
   - **[Stream Event Decorators](https://github.com/FixItFreb/BeepoBits/wiki/BeepoTwitch-Decorators)**
+- **[Troubleshooting](https://github.com/FixItFreb/BeepoBits/wiki/Troubleshooting)**
