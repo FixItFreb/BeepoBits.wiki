@@ -1,14 +1,13 @@
 Stream Events is one of the Event Domains that BeepoBits provides by default. Different streaming website integration addons send their events through this domain for you to capture and interact with.
 
-Any incoming event will be of the `StreamEvent` type:
-```C#
-public partial class StreamEvent : BeepoEvent
-{
-  public StringName type;
-  public Dictionary data;
-}
-```
-To listen on it, you have to define a listener that subscribes to the `StreamEvents` domain in BeepoBits:
+There are currently five different events you can listen for:
+- `DonationEvent`
+- `FollowEvent`
+- `RaidEvent
+- `RedeemEvent`
+- `SubscriptionEvent`
+
+To listen for the event, you have to define an `IBeepoListener` that subscribes to the `StreamEvents` domain in BeepoBits:
 ```C#
 public partial class CustomListener : Node, IBeepoListener
 {
@@ -19,22 +18,13 @@ public partial class CustomListener : Node, IBeepoListener
 
   public void Notify(BeepoEvent beepoEvent)
   {
-    if (beepoEvent is StreamEvent myEvent && myEvent.type = "follow")
+    if (beepoEvent is FollowEvent myEvent)
     {
-      GD.Print("You were just followed by " + myEvent.data["user_name"] + "!");
+      GD.Print("You were just followed by " + myEvent.user_name + "!");
     }
   }
 }
 ```
-
-Any incoming event will be of the `StreamEvent` type
-
-Currently available events types are:
-- `donation`
-- `follow`
-- `raid`
-- `redeem`
-- `subscription`
 
 # Reference
 ## Donation
