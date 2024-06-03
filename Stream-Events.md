@@ -3,7 +3,7 @@ Stream Events is one of the Event Domains that BeepoBits provides by default. Di
 There are currently five different events you can listen for:
 - `DonationEvent`
 - `FollowEvent`
-- `RaidEvent
+- `RaidEvent`
 - `RedeemEvent`
 - `SubscriptionEvent`
 
